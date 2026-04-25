@@ -1,0 +1,13 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+uploads/
+proctoring.log
+dist/
+build/
+.git/
+.gitignore
